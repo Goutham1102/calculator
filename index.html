@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Calculator</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="./script.js"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body class="bg-gray-200 flex justify-center items-center min-h-screen">
+
+  <div class="bg-white border border-gray-400 p-4 rounded w-72">
+    <h1 class="text-center text-xl font-bold mb-3">Calculator</h1>
+
+    <!-- Display -->
+    <input 
+      id="Result" 
+      type="text" 
+      placeholder="0" 
+      class="w-full border border-gray-400 mb-3 p-2 text-right"
+      readonly
+    >
+
+    <!-- Buttons -->
+    <div class="grid grid-cols-4 gap-2">
+      <button onclick="displayNumber(7)" class="border p-2">7</button>
+      <button onclick="displayNumber(8)" class="border p-2">8</button>
+      <button onclick="displayNumber(9)" class="border p-2">9</button>
+      <button onclick="displayNumber('*')" class="border p-2">*</button>
+
+      <button onclick="displayNumber(4)" class="border p-2">4</button>
+      <button onclick="displayNumber(5)" class="border p-2">5</button>
+      <button onclick="displayNumber(6)" class="border p-2">6</button>
+      <button onclick="displayNumber('-')" class="border p-2">-</button>
+
+      <button onclick="displayNumber(1)" class="border p-2">1</button>
+      <button onclick="displayNumber(2)" class="border p-2">2</button>
+      <button onclick="displayNumber(3)" class="border p-2">3</button>
+      <button onclick="displayNumber('+')" class="border p-2">+</button>
+
+      <button onclick="displayNumber(0)" class="border p-2 col-span-2">0</button>
+      <button onclick="displayNumber('/')" class="border p-2">/</button>
+      <button onclick="calculation()" class="border p-2">=</button>
+
+      <button onclick="clearText()" class="border p-2 col-span-2">AC</button>
+      <button onclick="lastDigit()" class="border p-2 col-span-2">Back</button>
+    </div>
+  </div>
+
+  
+</body>
+</html>
